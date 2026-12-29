@@ -1,0 +1,33 @@
+{
+ "n": 6063,
+ "name": "Urban Water & Floods Chronicler",
+ "function": "Diary of heavy rains and disruptions",
+ "palette": "#818cf8",
+ "layout": "ledger",
+ "port": 60630,
+ "defaults": [
+  120.0,
+  45.0,
+  5.0,
+  12.0
+ ],
+ "result": [
+  75.0,
+  6.25,
+  105.0,
+  37.5
+ ],
+ "inputs": [
+  "Heavy-rain days to log this year",
+  "Entries already written",
+  "Entries written per week",
+  "Weeks of diary keeping"
+ ],
+ "outputs": [
+  "Entries still to write",
+  "Needed per week",
+  "Projected entries",
+  "Diary progress (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"30\" y=\"16\" width=\"60\" height=\"88\" rx=\"8\" fill=\"none\" stroke=\"#818cf8\" stroke-width=\"5\"/><path d=\"M44 16 v88 M56 38 h22 M56 56 h22 M56 74 h14\" stroke=\"#818cf8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M82 22 l10 10 M92 22 l-10 10\" stroke=\"#818cf8\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+}
